@@ -1,3 +1,3 @@
-Welcome to the FhirLight wiki!
+Welcome to the FhirStarter wiki!
 
-This wiki intends on getting you started with FhirLight
+This wiki intends on helping on your way to create your first FhirStarter project
