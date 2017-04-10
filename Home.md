@@ -12,4 +12,4 @@ Note that **FhirStarter is based on DSTU2**
 
 You have Visual Studio 2015++
 You know Web API 
-You know how to map FHIR resources (check [DSTU2](https://www.hl7.org/fhir/DSTU2/)
+You know how to map FHIR resources (check [DSTU2](https://www.hl7.org/fhir/DSTU2/))
