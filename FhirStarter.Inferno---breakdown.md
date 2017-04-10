@@ -58,7 +58,7 @@ Let Visual Studio add the missing methods so you end up with something like this
         {
             throw new NotImplementedException();
         }
-    }`
+`
 
 ##  Filling out the blanks in the methods from the IFhirService interface
 
