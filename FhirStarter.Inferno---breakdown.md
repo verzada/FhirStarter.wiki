@@ -3,9 +3,9 @@ The [FhirStarter.Inferno](https://github.com/verzada/FhirStarter/tree/master/src
 
 To create your own service, make a new service under Services like this
 
-`public class ExampleService : IFhirService 
-  {
-  }`
+`public class ExampleService : IFhirService `
+`{`
+`}`
 
 
 Let Visual Studio add the missing methods so you end up with something like this
