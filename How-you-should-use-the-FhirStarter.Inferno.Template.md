@@ -10,8 +10,8 @@ As soon as you've added the project and see it compiles, then everything should 
 # The optional procedure
 
 1. Create an empty project in Visual Studio
-2. Add the FhirStarter.Flare nuget package to the project. 
-3. Now you have to setup the web.config and other options to make things work. This might take a while
+1. Add the FhirStarter.Flare nuget package to the project. 
+1. Now you have to setup the web.config and other options to make things work. This might take a while
 
 # Why the recommended procedure?
 
