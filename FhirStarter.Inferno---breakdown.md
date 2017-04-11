@@ -1,7 +1,5 @@
 # Folder structure
-The [FhirStarter.Inferno](https://github.com/verzada/FhirStarter/tree/master/src/FHIRStarter.Inferno) contains references to FhirStarter.Bonfire and Fhirstarter.Flare project.
-
-The ExamplePatientService under Services is meant to get you going.
+The [FhirStarter.Inferno](https://github.com/verzada/FhirStarter/tree/master/src/FHIRStarter.Inferno) contains references to FhirStarter.Bonfire and Fhirstarter.Flare project. The ExamplePatientService under Services is meant to get you going with a new FHIR server implementation.
 
 To create your own service, make a new service under Services like this
 
