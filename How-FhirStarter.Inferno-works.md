@@ -101,4 +101,3 @@ Updates a record in a dataprovider with the provided resource
 ### HttpResponse Delete(IKey key)
 
 Deletes a record by using the key
-
