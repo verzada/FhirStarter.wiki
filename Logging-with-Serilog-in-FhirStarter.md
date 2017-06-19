@@ -6,7 +6,9 @@ If there are settings lacking, then the logging framework will throw an argument
 
 ## Logging to file
 To just log to file, make sure the appSetting 
-`<add key="SerilogFilePath" value="C:\Log\Serilog\application.log"/>`
+`````````
+<add key="SerilogFilePath" value="C:\Log\Serilog\application.log"/>
+`````````
 is available in the web.config file. 
 Change the value to your preferred logging directory as well as file name.
 
