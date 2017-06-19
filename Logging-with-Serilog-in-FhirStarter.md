@@ -35,8 +35,8 @@ are available
 # Using FhirStarter.Serilog
 
 To log more than the default, you can access the customized Serilog tool by initializing the logger:
-`
+`````````
 Logger log = FhirStarter.Serilog.LoggerSerilog.GetLogger();
 log.Information(<input>
-`
+`````````
 The only thing the FhirStarter.Serilog.LoggerSerilog.GetLogger() does, is pre configure the logging settings according to the web.config. 
