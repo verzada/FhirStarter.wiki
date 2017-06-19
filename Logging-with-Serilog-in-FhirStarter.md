@@ -22,7 +22,7 @@ To log to Splunk, make sure the appSettings
 `````````
 are added to the web.config
 
-## Logging via TCP or UDP
+## Logging via TCP or UDP (under development)
 To log via TCP or UDP, make sure the appSettings
 `````````
     <!--Write tcp or udp in the setting-->
@@ -34,7 +34,7 @@ To log via TCP or UDP, make sure the appSettings
 `````````
 are available
 
-# Using FhirStarter.Serilog
+# Using FhirStarter.Serilog in general
 
 To log more than the default, you can access the customized Serilog tool by initializing the logger:
 `````````
@@ -42,3 +42,5 @@ Logger log = FhirStarter.Serilog.LoggerSerilog.GetLogger();
 log.Information(<input>
 `````````
 The only thing the FhirStarter.Serilog.LoggerSerilog.GetLogger() does, is pre configure the logging settings according to the web.config. 
+
+The most reliable setting at the moment is the logging to file, as the other options haven't been easy to test due to lacko of knowledge when it comes to Splunk setup.
