@@ -1,7 +1,7 @@
 Welcome to the FhirStarter wiki!
 
 This wiki intends on helping on your way to create your first FhirStarter project with DSTU2.
-Note that there's a STU3 project which we highly recommmend using if you are implementing a new service since updates to the DSTU2 core is probably not going to happen. 
+Note that there's a STU3 project which we highly recommmend using if you are implementing a new service since updates to the DSTU2 core is probably not going to happen from the maintainer of the DSTU2 library.
 
 ## Before you begin 
 
