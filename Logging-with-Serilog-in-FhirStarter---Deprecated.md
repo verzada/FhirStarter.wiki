@@ -1,3 +1,7 @@
+# Logging with Serilog has been deprecated
+
+The reason for this is due to the multitude of packages which Serilog comes with and the fact that settings must be added in the appSettings section instead of a Serilog section in the web / app.config. Making Serilog customizable for any situation is really taxing, and cannot be done at this moment. Instead, we're using log4net which is an easier logging tool to implement.
+
 # Setting up logging
 
 The custom Serilog tool looks for settings in the web.config (Refer to the app.config in the FhirStarter.Serilog.UnitTest project to review the latest settings). Mainly exceptions which are transformed to OperationOutcomes are logged by default.
